@@ -33,3 +33,27 @@ if ("IntersectionObserver" in window) {
 } else {
   document.querySelectorAll(".reveal").forEach((el) => el.classList.add("is-visible"));
 }
+
+const searchInput = document.getElementById("class-search");
+if (searchInput) {
+  const cards = Array.from(document.querySelectorAll("#class-grid .class-card"));
+  const countEl = document.getElementById("catalog-count");
+  const emptyEl = document.getElementById("catalog-empty");
+
+  const filterClasses = () => {
+    const q = searchInput.value.trim().toLowerCase();
+    let visible = 0;
+
+    cards.forEach((card) => {
+      const title = (card.dataset.title || card.querySelector("h3")?.textContent || "").toLowerCase();
+      const match = !q || title.includes(q);
+      card.hidden = !match;
+      if (match) visible += 1;
+    });
+
+    if (countEl) countEl.innerHTML = `Menampilkan <strong>${visible}</strong> kelas`;
+    if (emptyEl) emptyEl.hidden = visible > 0;
+  };
+
+  searchInput.addEventListener("input", filterClasses);
+}
