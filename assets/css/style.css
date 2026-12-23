@@ -430,6 +430,280 @@ p { margin: 0; }
   border: 1px dashed var(--line);
   border-radius: var(--radius);
 }
+
+/* ---------- Kontak Page ---------- */
+.section--contact { padding: 72px 0 104px; }
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 40px;
+}
+.contact-card {
+  padding: 36px 32px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  display: flex;
+  flex-direction: column;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.contact-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+.contact-card h3 { margin: 22px 0 8px; }
+.contact-value { font-weight: 700; color: var(--berry); font-size: 1.05rem; margin-bottom: 10px; }
+.contact-desc { color: var(--muted); margin-bottom: 24px; flex: 1; }
+.contact-action { align-self: flex-start; }
+.contact-link { align-self: flex-start; }
+
+.contact-map {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-sm);
+  background: var(--surface);
+}
+.contact-map iframe {
+  display: block;
+  width: 100%;
+  height: 380px;
+  border: 0;
+}
+
+/* ---------- FAQ Page ---------- */
+.section--faq-page { padding: 64px 0 40px; }
+.faq-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 48px;
+}
+.faq-pill {
+  padding: 9px 18px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--cocoa-2);
+  transition: background .2s ease, color .2s ease, border-color .2s ease;
+}
+.faq-pill:hover {
+  background: var(--berry);
+  border-color: var(--berry);
+  color: #fff;
+}
+.faq-groups {
+  display: grid;
+  gap: 48px;
+  max-width: 860px;
+}
+.faq-group-title {
+  font-size: clamp(1.4rem, 2.5vw, 1.85rem);
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--line);
+}
+.cta--compact { padding: 64px 0 104px; }
+
+/* ---------- Tentang Kami Page ---------- */
+.section--about { padding: 80px 0 40px; }
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+.about-copy h2 { margin-bottom: 24px; }
+.about-copy p { color: var(--muted); font-size: 1.05rem; line-height: 1.75; }
+.about-copy p + p { margin-top: 18px; }
+.about-copy strong { color: var(--cocoa); }
+
+.about-collage {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  grid-template-rows: 220px 220px;
+  gap: 16px;
+}
+.about-photo {
+  margin: 0;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+.about-photo--tall { grid-row: span 2; }
+
+/* ---------- Offline Class Page ---------- */
+.offline-list {
+  display: grid;
+  gap: 28px;
+  max-width: 920px;
+  margin: 0 auto;
+}
+.offline-card {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 32px;
+  align-items: center;
+  padding: 24px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.offline-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+.offline-media { aspect-ratio: 4 / 5; width: 100%; border-radius: var(--radius); }
+.offline-content {
+  padding: 8px 12px 8px 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.offline-badge {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: var(--rose);
+  color: var(--berry-dark);
+  font-size: 0.78rem;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+.offline-badge--gold { background: var(--cream-2); color: var(--caramel); }
+.offline-head h3 { font-size: 1.65rem; margin-bottom: 14px; }
+.offline-meta {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: var(--cocoa-2);
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin-bottom: 10px;
+}
+.offline-meta--loc { font-weight: 500; color: var(--muted); margin-bottom: 20px; }
+.offline-meta svg {
+  width: 18px;
+  height: 18px;
+  margin-top: 3px;
+  fill: none;
+  stroke: var(--berry);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex: none;
+}
+.offline-price {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding: 16px 0;
+  border-top: 1px dashed var(--line);
+  border-bottom: 1px dashed var(--line);
+  margin-bottom: 18px;
+}
+.offline-price .price { font-size: 1.75rem; color: var(--berry); }
+.offline-desc { color: var(--muted); margin-bottom: 24px; }
+.offline-cta { align-self: flex-start; }
+
+.benefit-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+.benefit-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 24px 26px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.benefit-icon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: var(--berry);
+  color: var(--cream);
+}
+.benefit-icon svg {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.benefit-card h3 { font-size: 1.1rem; margin-bottom: 4px; }
+.benefit-card p { color: var(--muted); font-size: 0.95rem; }
+
+/* ---------- Online Class Extra Sections ---------- */
+.online-why-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+.online-why-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 26px 28px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.online-why-card p { color: var(--cocoa-2); font-size: 1rem; line-height: 1.65; }
+.online-check {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--berry);
+  color: var(--cream);
+  margin-top: 2px;
+}
+.online-check svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.online-get-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.online-get-card {
+  padding: 28px 26px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.online-get-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+.online-get-card p { color: var(--cocoa-2); font-size: 0.98rem; line-height: 1.6; }
 .class-card {
   background: var(--surface);
   border-radius: var(--radius);
@@ -459,8 +733,9 @@ p { margin: 0; }
 .class-foot {
   margin-top: auto;
   display: flex;
-  justify-content: space-between;
-  align-items: center;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
   padding-top: 16px;
   border-top: 1px dashed var(--line);
 }
@@ -730,11 +1005,20 @@ p { margin: 0; }
   .hero-visual { justify-self: center; max-width: 440px; }
 
   .goal-grid { grid-template-columns: 1fr; }
+  .contact-grid { grid-template-columns: 1fr; }
+  .offline-card { grid-template-columns: 1fr; padding: 20px; gap: 20px; }
+  .offline-content { padding: 0; }
+  .offline-cta { width: 100%; }
+  .benefit-grid { grid-template-columns: 1fr; }
+  .online-why-grid { grid-template-columns: 1fr; }
+  .online-get-grid { grid-template-columns: repeat(2, 1fr); }
   .class-grid { grid-template-columns: repeat(2, 1fr); }
   .section-head--split { flex-direction: column; align-items: flex-start; }
 
   .why-inner { grid-template-columns: 1fr; }
   .why-visual { max-width: 460px; margin: 0 auto; width: 100%; }
+  .about-grid { grid-template-columns: 1fr; gap: 40px; }
+  .about-collage { grid-template-rows: 180px 180px; }
 
   .steps { grid-template-columns: repeat(2, 1fr); row-gap: 40px; }
   .steps::before { display: none; }
@@ -755,6 +1039,7 @@ p { margin: 0; }
   .stat + .stat { border-left: 0; border-top: 1px dashed var(--line); }
 
   .class-grid { grid-template-columns: 1fr; }
+  .online-get-grid { grid-template-columns: 1fr; }
   .steps { grid-template-columns: 1fr; }
   .step { display: flex; align-items: center; gap: 18px; text-align: left; }
   .step-num { margin: 0; flex: none; width: 56px; height: 56px; font-size: 1.1rem; }
